@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0169-majority-element) |
+| [0389-find-the-difference](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0496-next-greater-element-i) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0169-majority-element) |
+| [0389-find-the-difference](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0389-find-the-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Math
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0389-find-the-difference) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -129,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Sliding Window
 |  |
