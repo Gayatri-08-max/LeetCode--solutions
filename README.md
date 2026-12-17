@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0496-next-greater-element-i) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
