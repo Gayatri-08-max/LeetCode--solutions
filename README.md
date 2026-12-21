@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0035-search-insert-position) |
+| [0088-merge-sorted-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0496-next-greater-element-i) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0389-find-the-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0344-reverse-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3884-first-matching-character-from-both-ends) |
