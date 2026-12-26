@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2574-left-and-right-sum-differences](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3842-toggle-light-bulbs](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3842-toggle-light-bulbs](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3842-toggle-light-bulbs) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0389-find-the-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -129,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2169-count-operations-to-obtain-zero](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2169-count-operations-to-obtain-zero) |
+| [3842-toggle-light-bulbs](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
