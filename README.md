@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0496-next-greater-element-i) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
@@ -161,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 <!---LeetCode Topics End-->
