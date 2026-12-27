@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2169-count-operations-to-obtain-zero](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2652-sum-multiples](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3894-traffic-signal-color](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2169-count-operations-to-obtain-zero](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [3842-toggle-light-bulbs](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
