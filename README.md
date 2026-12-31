@@ -170,4 +170,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Gayatri-08-max/LeetCode--solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
